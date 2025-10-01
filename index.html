@@ -1,0 +1,578 @@
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Portifólio Arthur Croti</title>
+                <link rel="stylesheet" href="/style.css" class="stylesheet">
+                
+            </head>
+            <body>
+            <header class="header">
+        <div class="container nav" aria-label="Barra de navegação">
+            <!-- Esquerda: logo + nome -->
+        <a href="#topo" class="brand">
+    <img src="/SRC/LOGOS/LOGO ARTHUR CROTI.png" alt="Logo Arthur Croti" class="logo">
+    <span class="brand-name">Arthur Croti</span>
+    </a>
+
+            <!-- Direita: menu -->
+            <nav class="menu" aria-label="Menu principal">
+            <a href="#sobre">QUEM SOMOS</a>
+            <a href="#trabalhos">TRABALHOS</a>
+            <a href="#contato">CONTATO</a>
+            </nav>
+        </div>
+        </header>
+        <section class="hero" id="topo">
+                      <div class="hero-floaters" aria-hidden="true">
+            <img src="/SRC/LOGOS/LOGO PHOTOSHOP.png" alt="Adobe Photoshop" class="floater ps">
+            <img src="/SRC/LOGOS/LOGO AFTER.png" alt="Adobe After Effects" class="floater ae">
+            <img src="/SRC/LOGOS/LOGO  DAVINCI.png" alt="DaVinci Resolve" class="floater davinci">
+            <img src="/SRC/LOGOS/LOGO PREMIRE.png" alt="Adobe Premiere" class="floater pr">
+          </div>
+            <div class="container hero-content">
+              <div class="hero-text">
+                <h1 class="title">Transforme idéias em <strong> vídeos que vendem!</strong></h1>
+                <p class="sub">Produção e edição com storytelling, ritmo e conversão.</p>
+                <div class="hero-countdown" aria-live="polite">
+        <span class="cd-label">Essa oferta expira em:</span>
+        <div class="cd-timer" id="cd-hero">
+          <div class="cd-box">
+            <span class="cd-num" data-unit="h">24</span>
+            <span class="cd-lbl">horas</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" data-unit="m">00</span>
+            <span class="cd-lbl">min</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" data-unit="s">00</span>
+            <span class="cd-lbl">seg</span>
+          </div>
+        </div>
+      </div>
+              </div>
+              <div class="hero-media">
+                <iframe class="vsl" src="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/v2-croti.mp4" frameborder="0" title="VSL"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+                <button class="entre-contato">ENTRE EM CONTATO</button>
+              </div>
+            </div>
+        </section>
+        <!-- ================= SESSÃO 2 — QUEM SOMOS ================= -->
+<section class="about" id="sobre" aria-label="Quem somos">
+  <div class="about-wrap">
+
+    <!-- Coluna ESQUERDA: sua imagem PNG -->
+    <div class="about-media">
+      <!-- Substitua o src pelo caminho do seu PNG recortado -->
+      <img src="/SRC/object/Arthur.png" alt="Arthur Croti — Editor e Motion Designer" class="about-photo">
+    </div>
+
+    <!-- Coluna DIREITA: título + texto + card de ferramentas -->
+    <div class="about-text">
+      <h2 class="about-title">Quem somos</h2>
+      <div class="about-sub">
+        <p>🎬 São mais de 12 anos de experiência, vivendo intensamente cada etapa desse universo. Já editei de tudo um pouco — de gameplays que empolgam 🎮 até VSLs e vídeos de vendas que realmente convertem 💰. Também tive o privilégio de criar:</p>
+        <ul class="about-list">
+          <li>📺 Vídeos comerciais e criativos para tráfego pago</li>
+          <li>🏆 Cases de sucesso que inspiram confiança</li>
+          <li>🎥 Documentários e coberturas de eventos que eternizam momentos</li>
+          <li>⚡ Cortes hypados e dinâmicos para redes sociais, horizontais e no formato de reels</li>
+        </ul>
+        <p>🛠️ Minhas ferramentas são extensões da minha criatividade: Premiere Pro, After Effects, DaVinci Resolve e Photoshop. Cada projeto é tratado como único, com atenção aos detalhes, ritmo envolvente e identidade visual que fala direto com o público.</p>
+        <p>🚀 Mas mais do que um editor, eu sou um construtor de experiências visuais. Meu objetivo vai além de entregar vídeos bem feitos: quero que cada produção conecte, emocione e gere resultados reais para quem assiste.</p>
+        <p>💡 Acredito que um bom vídeo não é apenas imagem e som — é estratégia, é emoção, é a ponte entre a sua mensagem e o coração de quem está do outro lado da tela.</p>
+      </div>
+
+      <!-- Card de ferramentas (logos pequenos) -->
+      <div class="tools-card" aria-label="Ferramentas">
+        <img src="/SRC/LOGOS/after-effects.png" alt="After Effects" class="tool-ico">
+        <img src="/SRC/LOGOS/adobe-photoshop.png" alt="Photoshop" class="tool-ico">
+        <img src="/SRC/LOGOS/premiere-pro.png" alt="Premiere Pro" class="tool-ico">
+        <img src="/SRC/LOGOS/LOGO  DAVINCI.png" alt="DaVinci Resolve" class="tool-ico">
+        <img src="/SRC/LOGOS/illustrator.png" alt="Illustrator" class="tool-ico">
+        <img src="/SRC/LOGOS/LOGO-CANVA.png" alt="Canva" class="tool-ico">
+        <img src="/SRC/LOGOS/LOGO CAPCUT.png" alt="CapCut" class="tool-ico">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CLIENTES — CARROSSEL DE LOGOS ================= -->
+<section class="clients" id="clientes" aria-label="Nossos clientes">
+  <div class="clients-wrap">
+    <h2 class="clients-title">Clientes que já confiaram no meu trabalho</h2>
+
+    <!-- Trilho infinito (JS vai duplicar para efeito loop) -->
+    <div class="clients-carousel" data-speed="20" aria-roledescription="carousel">
+      <div class="clients-rail">
+        <!-- Substitua os src pelas suas 16 logos -->
+        <div class="client-item"><img src="/SRC/clientes/1.png" alt="Cliente 1"></div>
+        <div class="client-item"><img src="/SRC/clientes/2.png" alt="Cliente 2"></div>
+        <div class="client-item"><img src="/SRC/clientes/3.png" alt="Cliente 3"></div>
+        <div class="client-item"><img src="/SRC/clientes/4.png" alt="Cliente 4"></div>
+        <div class="client-item"><img src="/SRC/clientes/5.png" alt="Cliente 5"></div>
+        <div class="client-item"><img src="/SRC/clientes/6.png" alt="Cliente 6"></div>
+        <div class="client-item"><img src="/SRC/clientes/7.png" alt="Cliente 7"></div>
+        <div class="client-item"><img src="/SRC/clientes/8.png" alt="Cliente 8"></div>
+        <div class="client-item"><img src="/SRC/clientes/9.png" alt="Cliente 9"></div>
+        <div class="client-item"><img src="/SRC/clientes/10.png" alt="Cliente 10"></div>
+        <div class="client-item"><img src="/SRC/clientes/11.png" alt="Cliente 11"></div>
+        <div class="client-item"><img src="/SRC/clientes/12.png" alt="Cliente 12"></div>
+        <div class="client-item"><img src="/SRC/clientes/13.png" alt="Cliente 13"></div>
+        <div class="client-item"><img src="/SRC/clientes/14.png" alt="Cliente 14"></div>
+        <div class="client-item"><img src="/SRC/clientes/15.png" alt="Cliente 15"></div>
+        <div class="client-item"><img src="/SRC/clientes/16.png" alt="Cliente 16"></div>
+      </div>
+
+      <!-- Trilho duplicado para loop infinito -->
+      <div class="clients-rail clone" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PORTFÓLIO — CARROSSEL INFINITO (9:16) ================= -->
+<section class="portfolio-infinite" id="trabalhos" aria-label="Reels em destaque">
+  <div class="portfolio-wrap">
+    <h2 class="portfolio-title">Meus Trabalhos</h2>
+    <p class="portfolio-subtitle">Reels (9:16) — arraste para o lado e toque para assistir</p>
+
+    <!-- Trilho infinito (JS vai animar e duplicar) -->
+    <div class="infinite-carousel" data-speed="40" aria-roledescription="carousel">
+      <div class="rail">
+        <!-- Cada .item é um botão com a miniatura; NÃO reproduz aqui -->
+        <!-- Substitua os caminhos conforme necessário -->
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/1.mp4" aria-label="Assistir vídeo 1">
+          <img src="/SRC/thumbs-porifolio/1.png" alt="Thumb vídeo 1" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/2.mp4" aria-label="Assistir vídeo 2">
+           <img src="/SRC/thumbs-porifolio/2.png" alt="Thumb vídeo 2" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/3.mp4" aria-label="Assistir vídeo 3">
+         <img src="/SRC/thumbs-porifolio/3.png" alt="Thumb vídeo 3" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/4.mp4" aria-label="Assistir vídeo 4">
+           <img src="/SRC/thumbs-porifolio/4.png" alt="Thumb vídeo 4" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/5.mp4" aria-label="Assistir vídeo 5">
+           <img src="/SRC/thumbs-porifolio/5.png" alt="Thumb vídeo 5" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/6.mp4" aria-label="Assistir vídeo 6">
+           <img src="/SRC/thumbs-porifolio/6.png" alt="Thumb vídeo 6" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/7.mp4" aria-label="Assistir vídeo 7">
+           <img src="/SRC/thumbs-porifolio/7.png" alt="Thumb vídeo 7" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/8.mp4" aria-label="Assistir vídeo 8">
+           <img src="/SRC/thumbs-porifolio/8.png" alt="Thumb vídeo 8" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/9.mp4" aria-label="Assistir vídeo 9">
+           <img src="/SRC/thumbs-porifolio/9.png" alt="Thumb vídeo 9" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/10.mp4" aria-label="Assistir vídeo 10">
+           <img src="/SRC/thumbs-porifolio/10.png" alt="Thumb vídeo 10" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/11.mp4" aria-label="Assistir vídeo 11">
+           <img src="/SRC/thumbs-porifolio/11.png" alt="Thumb vídeo 11" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/12.mp4" aria-label="Assistir vídeo 12">
+           <img src="/SRC/thumbs-porifolio/12.png" alt="Thumb vídeo 12" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/13.mp4" aria-label="Assistir vídeo 13">
+           <img src="/SRC/thumbs-porifolio/13.png" alt="Thumb vídeo 13" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/14.mp4" aria-label="Assistir vídeo 14">
+           <img src="/SRC/thumbs-porifolio/14.png" alt="Thumb vídeo 14" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/15.mp4" aria-label="Assistir vídeo 15">
+           <img src="/SRC/thumbs-porifolio/15.png" alt="Thumb vídeo 15" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/16.mp4" aria-label="Assistir vídeo 16">
+           <img src="/SRC/thumbs-porifolio/16.png" alt="Thumb vídeo 16" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/17.mp4" aria-label="Assistir vídeo 17">
+           <img src="/SRC/thumbs-porifolio/17.png" alt="Thumb vídeo 17" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/18.mp4" aria-label="Assistir vídeo 18">
+           <img src="/SRC/thumbs-porifolio/18.png" alt="Thumb vídeo 18" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/19.mp4" aria-label="Assistir vídeo 19">
+           <img src="/SRC/thumbs-porifolio/19.png" alt="Thumb vídeo 19" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/20.mp4" aria-label="Assistir vídeo 20">
+           <img src="/SRC/thumbs-porifolio/20.png" alt="Thumb vídeo 20" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/21.mp4" aria-label="Assistir vídeo 21">
+           <img src="/SRC/thumbs-porifolio/21.png" alt="Thumb vídeo 21" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/22.mp4" aria-label="Assistir vídeo 22">
+           <img src="/SRC/thumbs-porifolio/22.png" alt="Thumb vídeo 22" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/23.mp4" aria-label="Assistir vídeo 23">
+           <img src="/SRC/thumbs-porifolio/23.png" alt="Thumb vídeo 23" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/24.mp4" aria-label="Assistir vídeo 24">
+           <img src="/SRC/thumbs-porifolio/24.png" alt="Thumb vídeo 24" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/25.mp4" aria-label="Assistir vídeo 25">
+           <img src="/SRC/thumbs-porifolio/25.png" alt="Thumb vídeo 25" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/26.mp4" aria-label="Assistir vídeo 26">
+           <img src="/SRC/thumbs-porifolio/26.png" alt="Thumb vídeo 26" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/27.mp4" aria-label="Assistir vídeo 27">
+           <img src="/SRC/thumbs-porifolio/27.png" alt="Thumb vídeo 27" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/28.mp4" aria-label="Assistir vídeo 28">
+           <img src="/SRC/thumbs-porifolio/28.png" alt="Thumb vídeo 28" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/29.mp4" aria-label="Assistir vídeo 29">
+           <img src="/SRC/thumbs-porifolio/29.png" alt="Thumb vídeo 29" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/30.mp4" aria-label="Assistir vídeo 30">
+           <img src="/SRC/thumbs-porifolio/29.png" alt="Thumb vídeo 29" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/31.mp4" aria-label="Assistir vídeo 31">
+           <img src="/SRC/thumbs-porifolio/30.png" alt="Thumb vídeo 30" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/32.mp4" aria-label="Assistir vídeo 32">
+           <img src="/SRC/thumbs-porifolio/31.png" alt="Thumb vídeo 31" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/33.mp4" aria-label="Assistir vídeo 33">
+           <img src="/SRC/thumbs-porifolio/32.png" alt="Thumb vídeo 32" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/34.mp4" aria-label="Assistir vídeo 34">
+           <img src="/SRC/thumbs-porifolio/33.png" alt="Thumb vídeo 33" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/35.mp4" aria-label="Assistir vídeo 35">
+           <img src="/SRC/thumbs-porifolio/34.png" alt="Thumb vídeo 34" class="thumb" loading="lazy">
+        </button>
+        <button class="item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/36.mp4" aria-label="Assistir vídeo 36">
+           <img src="/SRC/thumbs-porifolio/35.png" alt="Thumb vídeo 35" class="thumb" loading="lazy">
+        </button>
+      </div>
+
+      <!-- A segunda .rail será clonada via JS para criar o loop infinito -->
+      <div class="rail clone" aria-hidden="true"></div>
+    </div>
+
+    <!-- Viewer (modal) para tocar o vídeo quando clicar numa miniatura -->
+    <div class="viewer" aria-hidden="true" role="dialog">
+      <div class="viewer-backdrop" tabindex="-1"></div>
+      <div class="viewer-body" role="document" aria-label="Player de vídeo">
+        <button class="viewer-close" aria-label="Fechar"></button>
+        <video class="viewer-video" controls playsinline></video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SESSÃO 16:9 — CARROSSEL INFINITO (classes exclusivas) ============ -->
+<section class="wide-reels" id="trabalhos16x9" aria-label="Vídeos 16:9 em destaque">
+  <div class="wide-wrap">
+    <h2 class="wide-title">Meus Trabalhos (16:9)</h2>
+    <p class="wide-sub">Arraste para o lado e toque para assistir</p>
+
+    <!-- Trilho infinito (JS vai animar e duplicar) -->
+    <div class="wide-carousel" data-speed="34" aria-roledescription="carousel">
+      <div class="wide-track">
+        <!-- 6 vídeos 16:9 — substitua os caminhos conforme sua estrutura -->
+        <button class="wide-item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/1.mp4" aria-label="Assistir vídeo 1">
+          <video class="wide-thumb" muted playsinline preload="none">
+            <source src="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/1.mp4" type="video/mp4" />
+          </video>
+        </button>
+
+        <button class="wide-item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/2.mp4" aria-label="Assistir vídeo 2">
+          <video class="wide-thumb" muted playsinline preload="none">
+            <source src="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/2.mp4" type="video/mp4" />
+          </video>
+        </button>
+
+        <button class="wide-item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/3.mp4" aria-label="Assistir vídeo 3">
+          <video class="wide-thumb" muted playsinline preload="none">
+            <source src="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/3.mp4" type="video/mp4" />
+          </video>
+        </button>
+
+        <button class="wide-item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/4.mp4" aria-label="Assistir vídeo 4">
+          <video class="wide-thumb" muted playsinline preload="none">
+            <source src="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/4.mp4" type="video/mp4" />
+          </video>
+        </button>
+
+        <button class="wide-item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/5.mp4" aria-label="Assistir vídeo 5">
+          <video class="wide-thumb" muted playsinline preload="none">
+            <source src="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/5.mp4" type="video/mp4" />
+          </video>
+        </button>
+
+        <button class="wide-item" data-video="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/6.mp4" aria-label="Assistir vídeo 6">
+          <video class="wide-thumb" muted playsinline preload="none">
+            <source src="https://pub-a3330466a92e4685aee1279d33f189fc.r2.dev/169/6.mp4" type="video/mp4" />
+          </video>
+        </button>
+      </div>
+
+      <!-- A segunda trilha será clonada via JS para criar o loop infinito -->
+      <div class="wide-track wide-clone" aria-hidden="true"></div>
+    </div>
+
+    <!-- Modal exclusivo desta sessão (classes únicas para evitar conflito) -->
+    <div class="wide-viewer" aria-hidden="true" role="dialog">
+      <div class="wide-backdrop" tabindex="-1"></div>
+      <div class="wide-body" role="document" aria-label="Player 16:9">
+        <button class="wide-close" aria-label="Fechar">x</button>
+        <video class="wide-video" controls playsinline></video>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ============ /SESSÃO 16:9 — CARROSSEL INFINITO ============ -->
+ <!-- ================= FAQ — DÚVIDAS COMUNS ================= -->
+<section class="faq" id="faq" aria-label="Dúvidas frequentes">
+  <div class="faq-wrap">
+    <h2 class="faq-title">Dúvidas comuns que já ouvi (e como resolvo todas elas)</h2>
+
+    <div class="faq-list">
+
+      <!-- Item 1 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Está caro, não sei se vale a pena investir em edição de vídeo.
+        </button>
+        <div class="faq-answer">
+          <p>👉 O barato sai caro quando o vídeo não prende atenção. Com uma edição profissional, você transforma cliques em clientes. O investimento que você faz aqui retorna em autoridade, vendas e engajamento.</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Eu mesmo consigo editar de forma básica, por que contratar alguém?
+        </button>
+        <div class="faq-answer">
+          <p>👉 A diferença entre um vídeo “ok” e um vídeo que converte está nos detalhes invisíveis: ritmo, storytelling e impacto visual. Isso só um especialista garante.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Não sei se vídeo realmente ajuda a vender meu produto/serviço.
+        </button>
+        <div class="faq-answer">
+          <p>👉 Vídeo é o formato que mais gera conversão hoje. Se grandes marcas usam, é porque funciona. A pergunta não é se funciona, mas sim quando você vai começar a usar para lucrar também.</p>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Tenho medo de não gostar do resultado final.
+        </button>
+        <div class="faq-answer">
+          <p>👉 Eu trabalho com alinhamento total antes da entrega. Você acompanha o processo e pode sugerir ajustes. Resultado final sempre dentro da sua visão.</p>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          E se meu público não gostar?
+        </button>
+        <div class="faq-answer">
+          <p>👉 Não existe público que não gosta de vídeo bem feito. O que existe é vídeo sem estratégia. Meu trabalho é transformar o seu conteúdo em algo que conecta, engaja e vende.</p>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Não tenho tempo para ficar revisando vídeo.
+        </button>
+        <div class="faq-answer">
+          <p>👉 Você não precisa. Eu cuido de tudo: da organização até a entrega final, pronta para publicar. Você foca no seu negócio, eu garanto a qualidade.</p>
+        </div>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Mas eu não tenho muito material para editar.
+        </button>
+        <div class="faq-answer">
+          <p>👉 Mesmo com pouco material, eu transformo o que você tem em algo de impacto. E, se for preciso, eu te oriento a gravar de forma simples para multiplicar resultados.</p>
+        </div>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Já contratei edição antes e não deu certo.
+        </button>
+        <div class="faq-answer">
+          <p>👉 Entendo. Mas a diferença está na estratégia: não é só cortar e colar, é editar com ritmo, storytelling e foco em conversão. Eu não faço “vídeos bonitos”, faço vídeos que vendem.</p>
+        </div>
+      </div>
+
+      <!-- Item 9 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Meu negócio é pequeno, será que vale a pena investir em vídeo?
+        </button>
+        <div class="faq-answer">
+          <p>👉 Pequenos negócios são os que mais crescem com vídeo. Quem aposta cedo, sai na frente. Cada vídeo é uma vitrine aberta 24h para novos clientes.</p>
+        </div>
+      </div>
+
+      <!-- Item 10 -->
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Não sei se agora é o momento certo.
+        </button>
+        <div class="faq-answer">
+          <p>👉 Enquanto você espera, seus concorrentes estão atraindo o público com vídeos. O melhor momento é agora — antes que você perca espaço.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ================= DEPOIMENTOS — CARROSSEL ================= -->
+<section class="testimonials" id="depoimentos" aria-label="Depoimentos de clientes">
+  <div class="testimonials-wrap">
+    <h2 class="testimonials-title">O que meus clientes dizem</h2>
+
+    <!-- Carrossel infinito de depoimentos -->
+    <div class="testimonials-carousel" data-speed="25" aria-roledescription="carousel">
+      <div class="testimonials-rail">
+        
+        <!-- Cada depoimento -->
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Arthur transformou meus vídeos simples em peças que transmitem profissionalismo e emoção. Superou todas as minhas expectativas!”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Mariana Lopes</span>
+        </div>
+        
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Meus conteúdos ganharam vida! O ritmo e o storytelling que ele aplica deixam tudo envolvente.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Carlos Menezes</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Nunca imaginei que um vídeo pudesse gerar tanto engajamento. Depois da edição, minhas vendas dispararam.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Fernanda Alves</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Ele não entrega só edição, entrega estratégia. Meus vídeos agora têm propósito e resultado.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Ricardo Faria</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Sou detalhista e exigente, mas Arthur conseguiu me surpreender. A qualidade é absurda.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Juliana Ribeiro</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Além da técnica impecável, ele tem sensibilidade artística. Meus vídeos ficaram cinematográficos.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Gabriel Santos</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“O processo foi ágil e sem complicações. Recebi exatamente o que precisava para lançar minha campanha.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Camila Duarte</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Ele sabe traduzir ideias em imagens. Meu vídeo ficou tão bom que até concorrentes elogiaram.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Thiago Oliveira</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Cada corte, cada detalhe… tudo feito com perfeição. O retorno foi imediato!”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Patrícia Nogueira</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Arthur é um editor, mas também um contador de histórias. O resultado é envolvente demais.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Leonardo Martins</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Meus vídeos antes eram comuns, agora transmitem autoridade e profissionalismo.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Ana Beatriz Costa</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“A entrega foi rápida, o atendimento foi humano e o resultado impecável. Recomendo de olhos fechados.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Felipe Andrade</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Me surpreendi com o impacto visual. O público ficou preso até o último segundo.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Sofia Lima</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Ele entende o que converte. Meu vídeo virou uma máquina de gerar leads.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Eduardo Paiva</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Nunca tinha visto meu produto ser apresentado com tanta clareza e emoção. Vale cada centavo.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Larissa Moreira</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Foi a melhor decisão para minha marca. Arthur elevou meu nível de comunicação.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Bruno Ferreira</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“O profissionalismo e a criatividade se destacaram em cada segundo do vídeo.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Isabela Rocha</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Ele não só edita, ele entende o negócio e cria algo que realmente vende.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Rafael Cunha</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Arthur trouxe ritmo e impacto que meus vídeos nunca tiveram. Amei o resultado!”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Natália Campos</span>
+        </div>
+
+        <div class="testimonial-item">
+          <p class="testimonial-text">“Depois da edição dele, meus vídeos se tornaram meu principal cartão de visitas. Simplesmente incrível.”</p>
+          <span class="testimonial-name">⭐️⭐️⭐️⭐️⭐️ — Diego Monteiro</span>
+        </div>
+
+      </div>
+      <!-- Rail duplicado para efeito loop -->
+      <div class="testimonials-rail clone" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+<!-- ================= /DEPOIMENTOS ================= -->
+<!-- ================= /FAQ ================= -->
+ <section class="agendar">
+  <h2>Agende sua reunião comigo</h2>
+  <p>Escolha um horário disponível e marque sua reunião no Google Meet.</p>
+  <a href="https://calendar.app.google/zTopAmJbRruFq2xN6" target="_blank" class="btn-agendar">
+    📅 Agendar agora
+  </a>
+</section>
+
+<a href="https://wa.link/fw0e7k" target="_blank" class="whatsapp-float" aria-label="Fale comigo no WhatsApp">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+</a>
+
+        <script src="/script.js" defer></script>
+            </body>
+            </html>
